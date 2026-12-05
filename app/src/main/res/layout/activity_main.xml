@@ -127,16 +127,7 @@
             android:textColor="#BDBDBD"
             android:textSize="14sp" />
 
-        <Button
-            android:id="@+id/btnMusic"
-            android:layout_width="match_parent"
-            android:layout_height="56dp"
-            android:layout_marginTop="16dp"
-            android:backgroundTint="#2962FF"
-            android:text="CHOOSE MUSIC (\"JARVIS, PLAY THE MUSIC\")"
-            android:textColor="#FFFFFF"
-            android:textSize="14sp"
-            android:textStyle="bold" />
+<Button android:backgroundTint="#2962FF" android:id="@+id/btnMusic" android:layout_height="56dp" android:layout_marginTop="16dp" android:layout_width="match_parent" android:text="CHOOSE MUSIC (&quot;JARVIS, PLAY THE MUSIC&quot;)" android:textColor="#FFFFFF" android:textSize="14sp" android:textStyle="bold"/>
 
         <TextView
             android:id="@+id/tvMusicFile"
