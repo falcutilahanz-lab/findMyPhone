@@ -565,7 +565,7 @@ public class VoiceFinderService extends Service {
         launchAlertScreen();
 
         // Jarvis confirmation first, then the alarm itself.
-        playClip(R.raw.jarvis_confirmation_alarm, AudioAttributes.USAGE_ALARM, this::beginAlarmLoop);
+        playClip(R.raw.jarvis_playing_the_music, AudioAttributes.USAGE_ALARM, this::beginAlarmLoop);
     }
 
     private void beginAlarmLoop() {
