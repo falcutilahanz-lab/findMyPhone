@@ -24,6 +24,15 @@ jobs:
         with:
           gradle-version: "8.7"
 
+      - name: Download and extract Vosk model
+        run: |
+          mkdir -p app/src/main/assets/model-en-us
+          curl -L -o vosk-model.zip https://alphacephei.com/vosk/models/vosk-model-small-en-us-0.15.zip
+          unzip -q vosk-model.zip
+          cp -r vosk-model-small-en-us-0.15/* app/src/main/assets/model-en-us/
+          rm -rf vosk-model.zip vosk-model-small-en-us-0.15
+          ls -la app/src/main/assets/model-en-us
+
       - name: Build Debug APK
         run: gradle assembleDebug --no-daemon
 
