@@ -751,7 +751,7 @@ public class VoiceFinderService extends Service {
         stopListeningEngine(); // don't let the mic hear Jarvis' own voice
         handler.removeCallbacks(monitor);
         publish(STATE_MUSIC, "Command confirmed. Starting your music...");
-        playClip(R.raw.jarvis_confirmation_alarm, AudioAttributes.USAGE_MEDIA, this::startMusic);
+       playClip(R.raw.jarvis_playing_the_music, AudioAttributes.USAGE_MEDIA, this::startMusic);
     }
 
     private void startMusic() {
