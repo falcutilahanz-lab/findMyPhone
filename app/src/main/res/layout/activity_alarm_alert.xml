@@ -12,7 +12,7 @@
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:gravity="center"
-        android:text="NANDITO ANG PHONE MO!"
+        android:text="📱 YOUR PHONE IS HERE"
         android:textColor="#FFFFFF"
         android:textSize="36sp"
         android:textStyle="bold" />
@@ -23,7 +23,7 @@
         android:layout_marginTop="16dp"
         android:layout_marginBottom="48dp"
         android:gravity="center"
-        android:text="Tumutunog ang alarm. Pakinggan at hanapin."
+        android:text="Alarm active. Follow the sound to locate your device."
         android:textColor="#FFFFFF"
         android:textSize="18sp" />
 

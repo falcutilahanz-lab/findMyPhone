@@ -16,7 +16,7 @@
             android:layout_height="wrap_content"
             android:layout_marginTop="16dp"
             android:text="Find My Phone Using Voice"
-            android:textColor="#FFFFFF"
+            android:textColor="#00E5FF"
             android:textSize="26sp"
             android:textStyle="bold" />
 
@@ -24,7 +24,7 @@
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:layout_marginTop="8dp"
-            android:text="Sabihin: &quot;Jarvis alarm&quot; o &quot;Find my phone&quot; para tumunog ang alarm kahit naka-mute."
+            android:text="Voice assistant online. Say \"Find my phone\" to sound the alarm, or \"Jarvis, play the music\" to start your music."
             android:textColor="#BDBDBD"
             android:textSize="15sp" />
 
@@ -49,17 +49,17 @@
                 android:layout_height="wrap_content"
                 android:layout_marginStart="12dp"
                 android:layout_weight="1"
-                android:text="Naka-stop"
+                android:text="Offline"
                 android:textColor="#FFFFFF"
                 android:textSize="18sp" />
         </LinearLayout>
 
         <TextView
-            android:id="@+id/tvOffline"
+            android:id="@+id/tvEngine"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:layout_marginTop="12dp"
-            android:text="Offline readiness: chine-check..."
+            android:text="Voice engine: checking..."
             android:textColor="#BDBDBD"
             android:textSize="15sp" />
 
@@ -68,7 +68,7 @@
             android:layout_width="match_parent"
             android:layout_height="64dp"
             android:layout_marginTop="32dp"
-            android:backgroundTint="#00C853"
+            android:backgroundTint="#00E5FF"
             android:text="START VOICE LISTENING"
             android:textColor="#000000"
             android:textSize="16sp"
@@ -87,15 +87,85 @@
             android:textStyle="bold" />
 
         <Button
-            android:id="@+id/btnOfflinePack"
+            android:id="@+id/btnStopMusic"
             android:layout_width="match_parent"
             android:layout_height="56dp"
-            android:layout_marginTop="24dp"
+            android:layout_marginTop="12dp"
+            android:backgroundTint="#00E676"
+            android:text="STOP MUSIC"
+            android:textColor="#000000"
+            android:textSize="15sp"
+            android:textStyle="bold"
+            android:visibility="gone" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="32dp"
+            android:text="SOUNDS"
+            android:textColor="#757575"
+            android:textSize="13sp"
+            android:textStyle="bold" />
+
+        <Button
+            android:id="@+id/btnAlarmSound"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:layout_marginTop="8dp"
             android:backgroundTint="#2962FF"
-            android:text="I-SETUP ANG OFFLINE SPEECH PACK"
+            android:text="CHOOSE ALARM SOUND"
             android:textColor="#FFFFFF"
             android:textSize="14sp"
             android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/tvAlarmFile"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="6dp"
+            android:text="Alarm: system default"
+            android:textColor="#BDBDBD"
+            android:textSize="14sp" />
+
+        <Button
+            android:id="@+id/btnMusic"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:layout_marginTop="16dp"
+            android:backgroundTint="#2962FF"
+            android:text="CHOOSE MUSIC (\"JARVIS, PLAY THE MUSIC\")"
+            android:textColor="#FFFFFF"
+            android:textSize="14sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/tvMusicFile"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="6dp"
+            android:text="Music: not selected"
+            android:textColor="#BDBDBD"
+            android:textSize="14sp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="6dp"
+            android:text="Tip: long-press a choose button to reset it."
+            android:textColor="#757575"
+            android:textSize="12sp" />
+
+        <Button
+            android:id="@+id/btnBattery"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:layout_marginTop="24dp"
+            android:backgroundTint="#FFD600"
+            android:text="KEEP APP ALIVE (BATTERY SETTING)"
+            android:textColor="#000000"
+            android:textSize="14sp"
+            android:textStyle="bold"
+            android:visibility="gone" />
 
         <Button
             android:id="@+id/btnFullScreen"
@@ -103,7 +173,7 @@
             android:layout_height="56dp"
             android:layout_marginTop="12dp"
             android:backgroundTint="#FF6D00"
-            android:text="PAYAGAN ANG FULL-SCREEN ALARM"
+            android:text="ALLOW FULL-SCREEN ALARM"
             android:textColor="#000000"
             android:textSize="14sp"
             android:textStyle="bold"
@@ -113,7 +183,7 @@
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:layout_marginTop="32dp"
-            android:text="Tip: Naka-pause ang pakikinig kapag baterya &lt; 20%, may active call, o may nagpe-play na media."
+            android:text="Listening pauses automatically when the battery is below 20%, during calls, or while other apps play media."
             android:textColor="#757575"
             android:textSize="13sp" />
 

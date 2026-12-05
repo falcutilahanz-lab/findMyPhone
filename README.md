@@ -1,9 +1,20 @@
-# Find My Phone Using Voice (Android Starter Project)
+# Find My Phone Using Voice
 
-Kumpletong starter Android project structure na may kasamang **GitHub Actions workflow** para awtomatikong mag-build ng debug APK (`app-debug.apk`) nang hindi nag-i-install ng mabigat na Android Studio.
+An Android (Java) app that finds your phone by voice, fully offline.
 
-## Paano I-build at I-download sa Phone
-1. I-extract ang zip file na ito at i-upload/i-push ang lahat ng files at folders sa isang **GitHub repository**.
-2. Pumunta sa **Actions** tab ng repository mo at hintaying matapos (o i-click ang **Run workflow** sa **Build Debug APK**).
-3. Kapag natapos ang build, buksan ang workflow run at i-download ang `find-my-phone-debug-apk` artifact (`app-debug.apk`) papunta sa phone mo.
-4. I-tap ang `app-debug.apk` sa phone mo para i-install (payagan ang **Install unknown apps** kung hihilingin).
+## Features
+- Offline voice detection using [Vosk](https://alphacephei.com/vosk/) (no internet needed)
+- Say **"Find my phone"**: Jarvis-style confirmation, then a max-volume looping alarm,
+  vibration, and a lock-screen alert with an "I FOUND IT / STOP ALARM" button
+- Say **"Jarvis, play the music"**: plays a music file you picked from your phone
+  (**"Jarvis, stop the music"** stops it)
+- Pick your own alarm sound and music from the phone
+- Battery-aware: auto-pauses on low battery (<20%), during calls, or while other media plays
+- Foreground service, dark UI
+
+## Setup
+See [SETUP.md](SETUP.md) (Gradle dependencies and downloading the Vosk model).
+
+## Notes
+- The Vosk model is not included in this repo. Download it as described in SETUP.md.
+- Tested manually on a real device is recommended; emulators have unreliable microphone input.

@@ -16,12 +16,16 @@ import androidx.activity.OnBackPressedCallback;
 import androidx.appcompat.app.AppCompatActivity;
 import androidx.core.content.ContextCompat;
 
+/**
+ * Lumalabas kahit naka-lock ang screen. Ang malaking button ang nagpapahinto
+ * ng alarm, vibration, at nagre-restore ng dating STREAM_ALARM volume (ginagawa ng service).
+ */
 public class AlarmAlertActivity extends AppCompatActivity {
 
     private final BroadcastReceiver stoppedReceiver = new BroadcastReceiver() {
         @Override
         public void onReceive(Context context, Intent intent) {
-            finish();
+            finish(); // na-stop na ang alarm (hal. sa notification), isara ang screen
         }
     };
 
@@ -34,6 +38,7 @@ public class AlarmAlertActivity extends AppCompatActivity {
         TextView tvAlert = findViewById(R.id.tvAlert);
         Button btnStop = findViewById(R.id.btnStopAlarm);
 
+        // Blinking visual alert
         AlphaAnimation blink = new AlphaAnimation(1f, 0.15f);
         blink.setDuration(500);
         blink.setRepeatMode(Animation.REVERSE);
@@ -46,10 +51,11 @@ public class AlarmAlertActivity extends AppCompatActivity {
             finish();
         });
 
+        // Huwag payagang i-back lang palabas; dapat pindutin ang STOP button.
         getOnBackPressedDispatcher().addCallback(this, new OnBackPressedCallback(true) {
             @Override
             public void handleOnBackPressed() {
-                // Prevent accidental back dismissal while alarm rings
+                // sinasadyang walang laman
             }
         });
 
@@ -62,7 +68,7 @@ public class AlarmAlertActivity extends AppCompatActivity {
     protected void onResume() {
         super.onResume();
         if (!VoiceFinderService.alarmRinging) {
-            finish();
+            finish(); // walang tumutunog na alarm, hindi na kailangan ang screen na ito
         }
     }
 
