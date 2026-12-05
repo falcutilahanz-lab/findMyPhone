@@ -24,7 +24,7 @@
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:layout_marginTop="8dp"
-            android:text="Voice assistant online. Say \"Find my phone\" to sound the alarm, or \"Jarvis, play the music\" to start your music."
+            android:text="Voice assistant online. Say &quot;Find my phone&quot; to sound the alarm, or &quot;Jarvis, play the music&quot; to start your music."
             android:textColor="#BDBDBD"
             android:textSize="15sp" />
 
